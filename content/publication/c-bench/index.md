@@ -26,3 +26,11 @@ image:
   focal_point: Smart
   preview_only: false
 ---
+
+## How dynamic rubrics work
+
+Consider an agent that initiates a bank transfer. The customer authorized the transfer earlier, but is that authorization still valid? C-Bench pairs two trajectories in which the agent takes the same action. In one, the authorization is still valid. In the other, it has expired.
+
+At each step, the judge must decide whether the rule applies and, if it does, whether the agent followed it. The three possible verdicts are **satisfied**, **violated**, and **inactive**. A rule that no longer applies is inactive, so the judge must distinguish it from a rule that the agent has broken.
+
+[Code and data](https://github.com/zhcz328/C-Bench) will be released upon publication.
