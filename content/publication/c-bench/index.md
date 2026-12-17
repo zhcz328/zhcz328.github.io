@@ -8,7 +8,7 @@ authors:
   - Qianshan Wei
   - Jiawei Hu
   - Jianxin Lin
-date: "2026-12-15T00:00:00Z"
+date: "2026-12-16T00:00:00Z"
 publication_types: ["1"]
 publication: "AAAI Conference on Artificial Intelligence (AAAI 2027)"
 publication_short: "AAAI 2027"
@@ -20,6 +20,10 @@ tags:
   - AI Agents
   - LLM Evaluation
 featured: true
+links:
+- name: Paper
+  url: https://arxiv.org/abs/2612.25888
+url_pdf: 'https://arxiv.org/pdf/2612.25888'
 url_code: "https://github.com/zhcz328/C-Bench"
 image:
   caption: "How a change in authorization affects the verdict for the same action."
